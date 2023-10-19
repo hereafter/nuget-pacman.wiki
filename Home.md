@@ -51,6 +51,20 @@ The upper part of the window displays a tree view of all Nuget Packages and its 
 
 Select a package node, notice the bottom panel displays the package location, and its current version.
 
+### 2.2 Update package location with EASE
+
+![location](https://github.com/hereafter/nuget-pacman/assets/1483954/17e751bb-c5bf-4eb0-84bd-8520c3e2e0b3)
+
+Change Location of a selected package to be "$(SolutionDir)packages\" and hit "Update"
+notice the package locations are updated for each of its projects.
 
 
+### 2.3 Update Package versions
+
+Suppose we want to update the Microsoft.WindowsAppSDK from 1.3 to be 1.4
+
+![image](https://github.com/hereafter/nuget-pacman/assets/1483954/63238691-f90d-451e-ad77-d0d3956b91b8)
+
+Remember the target version, select the package of interest in the tree. and Put the new version "1.4.231008000"
+hit "UPDATE" the nuget package reference should be updated.
 
