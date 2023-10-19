@@ -12,7 +12,11 @@ This little application solves these two issues.
 
 Create a C++ WinUI3 project, unload the main project.
 
-`<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="..\..\packages\Microsoft.WindowsAppSDK.1.3.230602002\build\native\Microsoft.WindowsAppSDK.props" Condition="Exists('..\..\packages\Microsoft.WindowsAppSDK.1.3.230602002\build\native\Microsoft.WindowsAppSDK.props')" />
-  <Import Project="..\..\packages\Microsoft.Windows.SDK.BuildTools.10.0.22621.755\build\Microsoft.Windows.SDK.BuildTools.props" Condition="Exists('..\..\packages\Microsoft.Windows.SDK.BuildTools.10.0.22621.755\build\Microsoft.Windows.SDK.BuildTools.props')" />
-  <Import Project="..\..\packages\Microsoft.Windows.CppWinRT.2.0.220929.3\build\native\Microsoft.Windows.CppWinRT.props" Condition="Exists('..\..\packages\Microsoft.Windows.CppWinRT.2.0.220929.3\build\native\Microsoft.Windows.CppWinRT.props')" />`
+![image](https://github.com/hereafter/nuget-pacman/assets/1483954/82e6f376-c042-4d7f-85bc-7e6ffb6b2dfd)
+
+The nuget packages are imported with a relative path **"..\..\packages"**.
+It is very hard to move the project around, and we need to update the relative path accordingly.
+
+Not to mention each package have several references:
+![image](https://github.com/hereafter/nuget-pacman/assets/1483954/248b613c-d89e-44da-9279-8ad374c672b9)
+
