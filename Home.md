@@ -37,5 +37,20 @@ for example Microsoft.WindowsAppSDK to 1.4.*
 
 We notice the NuGet manager added a duplicated entry in the project file with RELATIVE path :(
 
-## 1. Nuget Pacman
+## 2. Nuget Pacman
+
+### 2.1 Open a Solution
+
+Click "open" button browse for a .sln file. or drag a solution file from Windows Explorer to the main window.
+
+![open](https://github.com/hereafter/nuget-pacman/assets/1483954/9d7c05d5-c956-4a5b-8bad-7b8e69f234d9)
+
+The upper part of the window displays a tree view of all Nuget Packages and its using projects as its children.
+
+![image](https://github.com/hereafter/nuget-pacman/assets/1483954/de885137-4201-471d-9845-66e1c7b69982)
+
+Select a package node, notice the bottom panel displays the package location, and its current version.
+
+
+
 
