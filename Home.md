@@ -8,6 +8,10 @@ This little application solves these two issues.
 1. Customize and unify NuGet packages cache location to be Solution based, rather than a folder related to each project file.
 1. Migrate package version to be a unique among all VC projects.
 
+![image](https://github.com/hereafter/nuget-pacman/assets/1483954/ee4216f9-edf7-431a-a94b-bd9093f0f213)
+
+Especially if you have a lot of projects pulled from different git repos
+
 ## 1. The Problem
 
 ### Firstly, Create a C++ WinUI3 project, unload the main project.
