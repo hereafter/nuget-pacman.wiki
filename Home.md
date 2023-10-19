@@ -8,7 +8,7 @@ This little application solves these two issues.
 1. Customize and unify NuGet packages cache location to be Solution based, rather than a folder related to each project file.
 1. Migrate package version to be a unique among all VC projects.
 
-## The Problem
+## 1. The Problem
 
 ### Firstly, Create a C++ WinUI3 project, unload the main project.
 
@@ -37,5 +37,5 @@ for example Microsoft.WindowsAppSDK to 1.4.*
 
 We notice the NuGet manager added a duplicated entry in the project file with RELATIVE path :(
 
-
+## 1. Nuget Pacman
 
